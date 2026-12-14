@@ -1,16 +1,45 @@
-# React + Vite
+Grandpa-Bakes 🍰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful bakery website built using React + Vite.
 
-Currently, two official plugins are available:
+About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Grandpa-Bakes is a bakery website designed to showcase bakery products and provide a delightful browsing experience.
 
-## React Compiler
+Tech Stack
+React
+Vite
+JavaScript
+ESLint
+Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the ESLint configuration
+bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+Navigate to the project folder:
+
+bash
+cd Grandpa-Bakes
+
+
+Install dependencies:
+
+bash
+npm install
+
+
+Start the development server:
+
+bash
+npm run dev
+
+Features
+Bakery website interface
+Fast development with Vite
+React component-based architecture
+License
+
+This project is for educational and development purposes.
