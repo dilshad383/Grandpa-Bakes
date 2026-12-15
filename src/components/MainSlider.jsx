@@ -7,8 +7,8 @@ import mainSlide1 from "../assets/main-slide1.jpg";
 import mainSlide2 from "../assets/main-slide2.jpg";
 import mainSlide3 from "../assets/main-slide3.jpg";
 import mainSlideSm1 from "../assets/main-slide-sm1.png";
-import mainSlideSm2 from "../assets/main-slide-sm2.png";
-import mainSlideSm3 from "../assets/main-slide-sm3.png";
+import mainSlideSm2 from "../assets/main-slide-sm2.jpg";
+import mainSlideSm3 from "../assets/main-slide-sm3.jpg";
 
 const MainSlider = () => {
   // safer init for SSR: default false, update in useEffect

@@ -5,6 +5,7 @@ import ExploreSlider from "../components/ExploreSlider";
 import OfferCard from "../components/OfferCard";
 import Button from "../components/Button";
 import TrendsSlider from "../components/TrendsSlider";
+import Products from "../components/Products";
 
 // Media
 import category1 from "../assets/category1.webp";
@@ -16,17 +17,17 @@ import category6 from "../assets/category6.avif";
 import category7 from "../assets/category7.webp";
 import category8 from "../assets/category8.avif";
 import category9 from "../assets/category9.webp";
-import offer1 from "../assets/offer1.webp";
-import offer2 from "../assets/offer2.webp";
-import offer3 from "../assets/offer3.webp";
-import offer4 from "../assets/offer4.webp";
-import offer5 from "../assets/offer5.webp";
-import offer6 from "../assets/offer6.webp";
-import offer7 from "../assets/offer7.webp";
+import explore1 from "../assets/explore1.jpg";
+import explore2 from "../assets/explore2.jpg";
+import explore3 from "../assets/explore3.jpg";
+import explore4 from "../assets/explore4.jpg";
+import explore5 from "../assets/explore5.jpg";
+import explore6 from "../assets/explore6.jpg";
+import explore7 from "../assets/explore7.jpg";
 import lipsicon from "../assets/lips-icon.png";
 import powdericon from "../assets/powder-icon.png";
 import usericon from "../assets/user-icon.png";
-import freegift from "../assets/freegift.png";
+import freegift from "../assets/explore20.jpg";
 import joinus from "../assets/joinus.png";
 import MainSlider from "../components/MainSlider";
 const categories = [
@@ -42,47 +43,47 @@ const categories = [
 ];
 const offerCards = [
   {
-    img: offer1,
+    img: explore1,
     code: 'Apply code "FESTIVEGLOW"',
     desc: "Shop any 3 products upto 379 at just ₹799",
     btn: "Explore",
   },
 
   {
-    img: offer2,
+    img: explore2,
     code: 'Apply code "WELCOME2MARS"',
     desc: "Flat 15% OFF on Your First Order",
     btn: "Explore",
   },
   {
-    img: offer3,
+    img: explore3,
     code: 'Apply code "FREEKAJAL"',
     desc: "Free Twist Up Kajal worth ₹229 on orders Above ₹549",
     btn: "Explore",
   },
 
   {
-    img: offer4,
+    img: explore4,
     code: 'Apply code "FREEMAKEUPKIT"',
     desc: "Free Makeup Kit worth ₹299 on orders Above ₹699",
     btn: "Explore",
   },
   {
-    img: offer5,
+    img: explore5,
     icon: powdericon,
     code: "Try the MARS Lipstick Shade Finder",
     desc: "Confusing Lipstick shades?",
     btn: "Find your shade",
   },
   {
-    img: offer6,
+    img: explore6,
     icon: lipsicon,
     code: "looking for a base?",
     desc: "Now, let’s get to the Base",
     btn: "Find your shade",
   },
   {
-    img: offer7,
+    img: explore7,
     icon: usericon,
     code: "Still confused?",
     desc: "Contact our beauty advisor",
@@ -105,6 +106,10 @@ const Home = () => {
           <Bestseller />
         </div>
       </div>
+      {/* Products */}
+      <div className="">
+        <Products/>
+      </div>
 
       {/* Explore Gifts & Combos */}
       <div className="px-12 mt-6">
@@ -112,7 +117,7 @@ const Home = () => {
         <ExploreSlider />
       </div>
 
-      {/* Curated Offers For You */}
+      {/* Curated explores For You */}
       <div className="px-10 mt-8 pb-10">
         <h2 className="section-heading mb-4">Curated Offers For You</h2>
         <div className="flex gap-4 overflow-x-auto flex-nowrap hide-scrollbar ">

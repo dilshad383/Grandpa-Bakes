@@ -66,7 +66,7 @@ const Header = () => {
   return (
     <div className="">
       {/* marquee */}
-      <div className="overflow-hidden whitespace-nowrap bg-[#8a0a26] text-white text-sm py-3 relative">
+      <div className="overflow-hidden whitespace-nowrap bg-[#4A0A17] text-white text-sm py-3 relative">
         {/* First Loop */}
         <div className="inline-block animate-marquee">
           <span className="mx-4">Get the Best Plum cakes</span>
@@ -80,7 +80,7 @@ const Header = () => {
         </div>
 
         {/* Second Loop for seamless scroll */}
-        <div className="inline-block absolute top-0 animate-marquee2">
+        <div className="inline-block absolute top-3 animate-marquee2">
           <span className="mx-4">Get the Best Plum cakes</span>
           <span className="mx-4">
             Book your order Now
@@ -93,7 +93,7 @@ const Header = () => {
       </div>
 
       {/* Header Bar */}
-      <div className="bg-black text-white py-4 px-10 flex justify-between items-center">
+      <div className="bg-[#7A1226] text-white py-4 px-10 flex justify-between items-center">
         {/* Left Section */}
         <div className="flex items-center gap-4">
           <RxHamburgerMenu
@@ -101,13 +101,9 @@ const Header = () => {
             onClick={toggleSidebar}
           />
           <Link className="flex" to="/">
-            <img className="w-18 rounded-full" src={logo} alt="Logo" />
+            <img className="w-16 h-16 rounded-full" src={logo} alt="Logo" />
             <img className="w-30 rounded-full" src={brandbg} alt="Logo" />
           </Link>    
-          <div className="flex items-center max-md:hidden gap-2">
-            <span className="text-sm">Categories</span>
-            <HiMiniChevronDown />
-          </div>
         </div>
 
         {/* Right Section */}
